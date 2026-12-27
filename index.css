@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+
+/* ---------- Brand design tokens (your palette, unchanged) ---------- */
+:root {
+  --blue: #2E5B8F;
+  --light-blue: #7DA7E0;
+  --cream: #F7F5EB;
+  --beige: #E5DCC8;
+  --white: #FFFFFF;
+  --charcoal: #374151;
+
+  --text: var(--charcoal);
+  --muted: #4B5563;           /* readable grey on cream and white */
+  --line: rgba(55, 65, 81, 0.16);
+  --blue-dark: #234A75;       /* hover state of the primary blue */
+
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-heading: 'Playfair Display', Georgia, serif;
+
+  --radius: 4px;
+  --shadow: 0 14px 36px rgba(46, 91, 143, 0.14);
+  --page-gutter: clamp(20px, 5vw, 72px);
+
+  font-family: var(--font-body);
+  color: var(--text);
+  background: var(--cream);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--cream);
+  line-height: 1.6;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid var(--light-blue);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
