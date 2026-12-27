@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Flavorly",
+    "slug": "flavorly",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.flavorly.app"
+    },
+    "android": {
+      "package": "com.flavorly.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#F7F5EB",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F7F5EB",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 240
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Flavorly needs access to your photos so you can add pictures to recipes, posts and your profile.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "scheme": "flavorly"
+  }
+}
